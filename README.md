@@ -76,9 +76,12 @@
 ```bash
 git clone https://github.com/elnarmen/camera-trap-bioclip.git
 cd camera-trap-bioclip
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 jupyter notebook camera_trap_bioclip.ipynb
 ```
+В Windows вместо `source .venv/bin/activate` выполните `.venv\Scripts\activate`.
 
 ## Использование
 
