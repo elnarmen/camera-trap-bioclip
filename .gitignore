@@ -1,0 +1,13 @@
+data/
+images.zip
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
+.gradio/
+.ruff_cache/
+.env
+.idea/
+.vscode/

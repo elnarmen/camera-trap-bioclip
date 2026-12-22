@@ -1,0 +1,14 @@
+# for local runs; the README results were obtained in Colab,
+# its versions are printed at the top of the notebook
+torch==2.16.0
+torchvision==0.29.2
+open_clip_torch==4.3.0
+megadetector==10.0.29
+gradio==6.34.0
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+tqdm==4.70.2
+jupyter
